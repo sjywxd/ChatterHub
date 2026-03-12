@@ -1,0 +1,57 @@
+/* Sidebar.module.css */
+.sidebar {
+  width: 60px;
+  background-color: #121212;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border-radius: 15px 0 0 15px;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  right: 20px;
+  height: 100vh;
+  z-index: 100;
+}
+
+.navButton {
+  width: 50px;
+  height: 50px;
+  border: none;
+  background: transparent;
+  color: #a0a0b0;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.navButton:hover,
+.navButton.active {
+  background-color: #1e1e2f;
+  color: #4f92ff;
+}
+
+.navButton.active::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 40px;
+  background-color: #4f92ff;
+  border-radius: 2px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  filter: invert(1) brightness(2);
+}

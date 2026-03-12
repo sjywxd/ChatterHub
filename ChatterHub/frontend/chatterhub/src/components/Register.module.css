@@ -1,0 +1,165 @@
+.container {
+  min-height: 100vh;
+  background: #0e0e10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.card {
+  width: 420px;
+  background: #16161a;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #b3b3b3;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.formRow {
+  display: flex;
+  gap: 16px;
+}
+
+.inputs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  background: #0e0e10;
+  border: 1px solid #2a2a2e;
+  border-radius: 10px;
+  padding: 12px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.input::placeholder {
+  color: #777;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.button {
+  margin-top: 10px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #5a52e0;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  background: rgba(255, 75, 75, 0.15);
+  border: 1px solid #ff4b4b;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.verifyBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.verifyText {
+  font-size: 14px;
+  color: #ccc;
+  text-align: center;
+}
+
+.codeInput {
+  background: #0e0e10;
+  border: 1px solid #2a2a2e;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 6px;
+  color: #fff;
+}
+
+.codeInput:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.passwordWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.eyeButton {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #fff;
+}
+
+.switchAuth {
+  font-size: 14px;
+  color: #ccc;
+  text-align: center;
+  margin-top: 16px;
+}
+
+.link {
+  color: #6c63ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
